@@ -51,6 +51,19 @@ Demo phần add chapter &rarr; upload file &rarr; sắp xếp file &rarr; upload
 ### 3. manage comic
 - edit truyện &rarr; xóa truyện
 ## Demo phần admin
+### 1. Demo manage account
+- list account
+- demo ban/pardon account 
+### 2. Demo manage all comic
+### 3. Demo manage all genre 
+Edit and delete every comic from every uploader
+### 4. Demo manaage report
+### 5. Demo manage request
+- view request &rarr; approval request &rarr; reject 
+
+
+
+
 
 
 
