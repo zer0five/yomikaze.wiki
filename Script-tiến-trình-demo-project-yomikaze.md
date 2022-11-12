@@ -8,9 +8,8 @@ Search trống &rarr; search không có &rarr; search có comic
 ### 4. Demo phần view comic infor
 click vào comic
 ### 5. Demo phần đoc comic
-Click vào comic chapter &rarr; chọn chapter để đọc  &rarr; read lastest  &rarr; đọc tiếp
+Click vào comic chapter &rarr; chọn chapter để đọc  &rarr; read lastest 
 ### 6. Demo phần chia sẻ link các thứ 
-
 ## Demo phần authen
 ### 1. Đăng ký
 Demo phần đăng ký : bắt lỗi nhập sai validation &rarr; nhập tài khoản đã tồn tại &rarr; bỏ trống &rarr; ... &rarr; Đăng ký thành công
@@ -32,7 +31,7 @@ nhập trống message &rarr; nhập message quá ngắn or quá dài &rarr; req
 ### 5. Demo phần advance search 
 nhấp trống &rarr; nhập đúng
 ### 6. Demo phần history
-Vào xem chap một truyện -> vào xem history
+Vào xem chap một truyện &rarr; vào xem history &rarr; đọc tiếp
 ### 7. Demo phần Library 
 Add to library &rarr; vào library xem đã có truyện hay chưa  &rarr; remove from library
 ### 8. Demo phần report comic
